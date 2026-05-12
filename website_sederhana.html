@@ -1,0 +1,339 @@
+<html lang="id"> <!-- Menentukan bahasa website adalah Bahasa Indonesia -->
+    <head>
+    <meta charset="UTF-8"><!-- agar simbol dan huruf khusus dapat di tampilkan -->
+    <title>My Music Playlist</title>
+
+     <style> 
+ body{
+     background-color: #0d0638;
+     font-family: Arial, sans-serif;
+     color: white;
+     margin: 0;
+     padding: 0;
+    }
+ header{
+    background-color:#24106d;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+ header h1{
+            margin: 0;
+            font-size: 35px;
+        }
+
+header p{
+            margin-top: 5px;
+            color: #d6d6ff;
+        }
+nav{ /*Membuat menu navigasi*/
+    background-color: #13045794;
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+            color: #ccd9e7;
+        }
+    
+        /* BOX */
+
+        .box{
+            background-color: #1a0d57;
+            width: 85%;
+            margin: 25px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+        }
+         /* TABLE */
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #25106d;
+        }
+
+        th{
+            background-color: #3c1ba3;
+            color: white;
+        }
+        th, td{
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #5d45c7;
+        }
+
+        tr:hover{
+            background-color: #34208f;
+        }
+
+        /* FORM */
+
+        input, select{
+            width: 80%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: none;
+        }
+         /* BUTTON */
+
+        button{
+            background-color: #5d45c7;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+ button:hover{
+            background-color: #7c65e0;
+            transform: scale(1.03);
+        }
+
+        /* LIST */
+
+        ul{
+            line-height: 30px;
+        }
+ /* FOOTER */
+
+        footer{
+            background-color: #17084d;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+    </style>
+    </head>
+
+<body style="background-color: rgba(5, 1, 56, 0.603);">
+
+    <header>
+    <h1>🎵 My Music Playlist</h1>
+    <p>Tempat berbagi lagu favorit</p>
+    </header>
+
+    <nav>
+        <a href="">Home</a>
+        <a href="">Playlist</a>
+        <a href="">Top Song</a>
+        <a href="">About</a>
+    </nav>
+
+    <div class="box"> <!-- Membuat kotak (fungsi box) -->
+        <center><h2>🎶 Daftar Lagu Favorit</h2></center>
+        <div class="lagu-card">
+        <center>
+        <table border="1" cellpadding="10" cellspacing="0"> <!-- Menampilkan daftar lagu dalam bentuk tabel -->
+            <tr>
+                <th width="50" height="50">NO</th>
+                 <th width="50" height="50">Judul Lagu</th>
+                  <th width="50" height="50">Penyanyi</th>
+                  <th width="50" height="50">Genre</th>
+                  <th width="100" height="50">Play Music</th>
+            </tr>
+
+            <tr>  <!-- LAGU 1 -->
+                 <td width="50" height="70"> 1</td>
+
+                 <td width="50" height="70"> Never let go</td>
+                  <td width="50" height="70"> Lnghshot </td>
+                  <td width="50" height="70"> K-POP </td> 
+
+              <td>
+                <audio controls> <!-- Memutar musik langsung di website -->
+                    <source src="LNGSHOT.mp3" type="audio/mpeg">
+                    Browser tidak mendukung audio.
+                </audio>
+            </td>
+            </tr>
+
+            <tr>
+                 <td width="50" height="70"> 2 </td>
+
+                 <td width="50" height="70"> Of My Face </td>
+                  <td width="50" height="70"> Justin Bieber</td>
+                  <td width="50" height="70"> pop </td>
+
+                  <td>
+                <audio controls>
+                    <source src="OffMyFace.mp3" type="audio/mpeg">
+                    Browser tidak mendukung audio.
+                </audio>
+
+            </td>
+          </tr>
+
+           <tr>  <!-- LAGU 3 -->
+                 <td width="50" height="70"> 3</td>
+
+                 <td width="50" height="70"> Shy</td>
+                  <td width="50" height="70"> Jai Waetford</td>
+                  <td width="50" height="70"> POP </td> 
+
+              <td>
+                <audio controls> 
+                    <source src="SHY.mp3" type="audio/mpeg">
+                    Browser tidak mendukung audio.
+                </audio>
+            </td>
+            </tr>
+
+        </table>
+        </center>
+        </div>
+
+        <!-- TOP SONG -->
+                 <div class="box">
+                    <h2>🔥 Top Song Minggu Ini</h2>
+
+                    <ul id="topSong">
+                         <li>Perfect - Ed Sheeran</li>
+                        <li>Off My Face - Justin Bieber</li>
+                    </ul>
+
+                     <!-- TOMBOL RESET -->
+            <button onclick="resetTopSong()"> 
+                Reset Top Song
+            </button>
+            </div>
+
+                  <!-- TENTANG WEBSITE -->
+
+        <div class="box">
+
+            <h2>💜 Tentang Website</h2>
+            <p>
+                Website ini dibuat untuk para penyuka musik.
+                Kamu bisa melihat playlist lagu favorit dan berbagi rekomendasi lagu terbaikmu.
+            </p>
+        </div>
+
+        <!-- FORM -->
+
+    <div class="box">
+
+        <h2>🎧 Rekomendasi Lagu</h2>
+
+        <form>
+
+            <label>Judul Lagu</label><br><br>
+
+            <input
+                type="text"
+                id="judul"
+                placeholder="Masukkan judul lagu"
+            ><br><br>
+
+                <label>Nama Penyanyi</label><br><br>
+
+                <input 
+                type="text" 
+                id="penyanyi" 
+                placeholder="Masukkan nama penyanyi"
+                ><br><br>
+
+                <label>Genre</label><br><br>
+
+                <select id="genre">
+                <option>Pop</option>
+                <option>K-POP</option>
+                <option>Indie</option>
+                <option>Rock</option>
+                </select><br><br>
+
+               <button
+                type="button"
+                onclick="kirimLagu()"
+            >
+                Kirim
+            </button>
+            </form>
+            <ul id="hasilRekomendasi"></ul>
+
+        </div>
+        <!-- QUOTES -->
+
+        <div class="box">
+
+            <h2>🎶 Quotes Musik</h2>
+
+            <p>
+                "Music is the strongest form of magic."
+            </p>
+
+        </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 My Music Playlist
+    </footer> <!-- bagian bawah website -->
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+        function resetTopSong(){
+
+    document.getElementById("topSong").innerHTML =
+    "<li>Belum ada top song</li>";
+
+}
+
+        function kirimLagu(){
+
+            let judul =
+            document.getElementById("judul").value;
+
+            let penyanyi =
+            document.getElementById("penyanyi").value;
+
+            let genre =
+            document.getElementById("genre").value;
+
+            let list =
+            document.createElement("li");
+
+             if(judul == "" || penyanyi == ""){ 
+            alert("Isi dulu datanya!");
+            return;
+            } // Mencegah form kosong dikirim
+
+            list.innerHTML =
+            "🎵 " + judul +
+            " - " + penyanyi +
+            " (" + genre + ")";
+
+            document
+            .getElementById("hasilRekomendasi")
+            .appendChild(list); /*Menambahkan rekomendasi lagu baru ke halaman*/
+
+            alert("🎧 Rekomendasi lagu berhasil dikirim!"); /*Menampilkan pesan pop-up*/
+
+            document.getElementById("judul").value = "";
+            document.getElementById("penyanyi").value = "";
+
+        }
+
+    </script>
+
+
+    </body>
+</html>
